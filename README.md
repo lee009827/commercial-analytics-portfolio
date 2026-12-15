@@ -21,8 +21,12 @@ I compared **ten Fuji offers across five stores** in Ho Chi Minh City, interview
 One promotion left just **3,667 VND/kg** above the approximate historical port price for import charges, logistics, losses and margins. Before a trial, I would check delivered costs and ask who funds the discount.
 
 [Explore the dashboards, all 63 rankings and the fieldwork evidence](Evidence/README.md)
-
 ---
+Technical Documentation & Supporting Materials
+I have documented the complete analytical workflow for both projects and maintain a private archive of the supporting materials.
+- Project A: Python data cleaning scripts, SQL queries, data validation procedures, reconciliation methodology and reproducible examples.
+- Project B: Field research protocols, anonymised observation and interview records, commercial calculations and supporting evidence.
+To keep this portfolio focused on commercial findings and research decisions, detailed technical documentation and supporting materials are available on request, subject to confidentiality and data-sharing restrictions.
 
 I designed both studies, conducted the store visits for Project B and made the commercial judgements. AI assisted with coding, data processing, visualisation, calculation checks and editing.
 
