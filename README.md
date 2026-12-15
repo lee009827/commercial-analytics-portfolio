@@ -1,0 +1,33 @@
+# Commercial Analytics Portfolio
+
+**Shuze (Peter) Li** · Commercial analysis & market research · Ho Chi Minh City, Vietnam
+
+| Read the PDF | Where to start |
+|---|---|
+| [**01 · Vietnam retail expansion**](01_Vietnam_Retail_Expansion.pdf) | My recommendation (p. 1) and the two rankings compared (p. 10). |
+| [**02 · Chinese Fuji apples in Vietnam**](02_Chinese_Fuji_Market_Entry.pdf) | Store visits (p. 3) and promotional pricing (p. 5). |
+| [**03 · Behind the Analysis**](03_Behind_the_Analysis.pdf) | Why I reconsidered Can Tho (p. 3) and where my judgement mattered (pp. 4–5). |
+
+## Project A · Where would I spend a retailer’s research budget?
+
+**Investigate Ninh Binh first.** Across Vietnam’s 63 pre-2025 provinces and cities, it led both official rankings for nominal retail and services growth in 2022–2024. I would ask local retailers, *“Who keeps shopping after the tourists leave?”*
+
+**Keep Can Tho on the shortlist.** Three official sources share a 2022 baseline but put growth through 2024 at **0.05%, 22.40% and 27.97%**. I would check coverage and revisions first.
+
+## Project B · Could Chinese Fuji compete on price?
+
+I compared **ten Fuji offers across five stores** in Ho Chi Minh City, interviewed staff and sent the client an assessment and business leads within two days.
+
+One promotion left just **3,667 VND/kg** above the approximate historical port price for import charges, logistics, losses and margins. Before a trial, I would check delivered costs and ask who funds the discount.
+
+[Explore the dashboards, all 63 rankings and the fieldwork evidence](Evidence/README.md)
+
+---
+
+I designed both studies, conducted the store visits for Project B and made the commercial judgements. AI assisted with coding, data processing, visualisation, calculation checks and editing.
+
+Python and SQL scripts, a runnable sample and anonymised Excel workbooks are available on request.
+
+*Open the downloaded PDFs in a reader to use the bookmarks.*
+
+© 2026 Shuze Li · [Rights and attribution](Evidence/README.md#rights-and-attribution) · v1.0
