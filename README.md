@@ -1,11 +1,11 @@
 # Commercial Analytics Portfolio
 
-**Shuze (Peter) Li** · Commercial analysis & market research · Ho Chi Minh City, Vietnam
+**Shuze (Peter) Li** · Commercial Analysis & Market Research · Ho Chi Minh City, Vietnam
 
 | Read the PDF | Where to start |
 |---|---|
-| [**01 · Vietnam retail expansion**](01_Vietnam_Retail_Expansion.pdf) | My recommendation (p. 1) and the two rankings compared (p. 10). |
-| [**02 · Chinese Fuji apples in Vietnam**](02_Chinese_Fuji_Market_Entry.pdf) | Store visits (p. 3) and promotional pricing (p. 5). |
+| [**01 · Vietnam Retail Expansion**](01_Vietnam_Retail_Expansion.pdf) | My recommendation (p. 1) and the comparison between two official rankings (p. 10). |
+| [**02 · Chinese Fuji Apples in Vietnam**](02_Chinese_Fuji_Market_Entry.pdf) | Store visits (p. 3) and promotional pricing (p. 5). |
 | [**03 · Behind the Analysis**](03_Behind_the_Analysis.pdf) | Why I reconsidered Can Tho (p. 3) and where my judgement mattered (pp. 4–5). |
 
 ## Project A · Where would I spend a retailer’s research budget?
@@ -21,17 +21,24 @@ I compared **ten Fuji offers across five stores** in Ho Chi Minh City, interview
 One promotion left just **3,667 VND/kg** above the approximate historical port price for import charges, logistics, losses and margins. Before a trial, I would check delivered costs and ask who funds the discount.
 
 [Explore the dashboards, all 63 rankings and the fieldwork evidence](Evidence/README.md)
----
-Technical Documentation & Supporting Materials
+
+## Technical Documentation & Supporting Materials
+
 I have documented the complete analytical workflow for both projects and maintain a private archive of the supporting materials.
-- Project A: Python data cleaning scripts, SQL queries, data validation procedures, reconciliation methodology and reproducible examples.
-- Project B: Field research protocols, anonymised observation and interview records, commercial calculations and supporting evidence.
-To keep this portfolio focused on commercial findings and research decisions, detailed technical documentation and supporting materials are available on request, subject to confidentiality and data-sharing restrictions.
 
-I designed both studies, conducted the store visits for Project B and made the commercial judgements. AI assisted with coding, data processing, visualisation, calculation checks and editing.
+- **Project A** — Python data cleaning scripts, SQL queries, data validation procedures, reconciliation methodology, data dictionaries and reproducible examples.
+- **Project B** — Field research protocols, anonymised observation and interview records, commercial calculations, fieldwork photographs and supporting evidence.
 
-Python and SQL scripts, a runnable sample and anonymised Excel workbooks are available on request.
+To keep this portfolio focused on commercial findings and research decisions, detailed technical documentation and supporting materials are **available on request**, subject to confidentiality and data-sharing restrictions.
 
-*Open the downloaded PDFs in a reader to use the bookmarks.*
+## Personal Contribution & AI Assistance
+
+I designed both studies, established the research frameworks, conducted the store visits for Project B and made the commercial judgements. AI assisted with coding, data processing, visualisation, calculation checks and editing.
+
+For a more personal account of my research decisions, methodological trade-offs and reflections on the role of AI, see [Behind the Analysis](03_Behind_the_Analysis.pdf).
+
+---
+
+*Open the downloaded PDFs in a PDF reader to use the bookmarks.*
 
 © 2026 Shuze Li · [Rights and attribution](Evidence/README.md#rights-and-attribution) · v1.0
